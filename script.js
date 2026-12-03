@@ -6,8 +6,8 @@ function wait(second) {
   return new Promise((Resolve) => {
     setTimeout(Resolve, second * 1000)
   })
-
 }
+
 function GetUser(id) {
   fetch(`https://jsonplaceholder.typicode.com/users/${id}`)
     .then(res => {
